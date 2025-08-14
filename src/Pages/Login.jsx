@@ -11,7 +11,7 @@ const Login = () => {
   const handleLogin = (e) => {
     e.preventDefault();
     console.log('Role:', role);
-    console.log('Username:', username);
+    console.log('Username2:', username);
     console.log('Password:', password);
 
     // Redirect based on role
